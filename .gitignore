@@ -1,0 +1,15 @@
+__pycache__/
+.venv/
+.ruff_cache/
+build/
+dist/
+installer/
+build-logo.png
+*.pdf
+*.csv
+*.json
+*.log
+*.zip
+*.exe
+*.txt
+!requirements*.txt
